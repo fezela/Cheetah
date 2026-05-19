@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="HexTheme" format=3 uid="uid://cuouvon0yjnd6"]
+
+[ext_resource type="Script" uid="uid://b8xwix1287ys" path="res://HexTheme.gd" id="1_l8ux8"]
+
+[resource]
+script = ExtResource("1_l8ux8")
+primary = Color(0.2, 0.5019608, 0.8, 0.8)
+secondary = Color(0.101960786, 0.101960786, 0.101960786, 1)
+tertiary = Color(1, 1, 1, 1)
+highlight = Color(0.4, 0.7490196, 1, 0.9019608)
+metadata/_custom_type_script = "uid://b8xwix1287ys"

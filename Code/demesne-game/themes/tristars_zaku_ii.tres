@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="HexTheme" format=3 uid="uid://dwtrajf5jvb5m"]
+
+[ext_resource type="Script" uid="uid://b8xwix1287ys" path="res://HexTheme.gd" id="1_xr3kv"]
+
+[resource]
+script = ExtResource("1_xr3kv")
+theme_name = "Tri-Stars Zaku II"
+color1 = Color(0.74966514, 0.40584272, 0.9142966, 0.8)
+color2 = Color(0.2784093, 0.2694199, 0.2784093, 0.71000004)
+color4 = Color(0.74966514, 0.40584272, 0.9142966, 0.3)
+primary = Color(0.7490225, 0.40443814, 0.9138015, 0.8)
+secondary = Color(0.2784093, 0.2694199, 0.2784093, 0.71000004)
+tertiary = Color(1, 1, 1, 1)
+highlight = Color(0.74966514, 0.40584272, 0.9142966, 0.3)
+metadata/_custom_type_script = "uid://b8xwix1287ys"

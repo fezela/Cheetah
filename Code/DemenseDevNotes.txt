@@ -1,0 +1,109 @@
+Control (main UI)
+├── SubViewportContainer  ← sized/positioned wherever you want the board
+│   └── SubViewport
+│       └── Node2D (HexBoard.gd)
+├── Panel (sidebar)
+├── Panel (stats)
+└── Panel (inventory etc)
+
+TENNIS
+
+# HexTheme.gd
+class_name HexTheme
+extends Resource
+
+@export var theme_name: String = "Unnamed"
+@export var color1: Color = Color(1.0, 1.0, 1.0, 1.0)
+@export var color2: Color = Color(0.0, 0.0, 0.0, 1.0)
+@export var color3: Color = Color(0.5, 0.5, 0.5, 1.0)
+@export var color4: Color = Color(1.0, 1.0, 0.0, 1.0)
+
+# assignable roles
+@export var primary:   Color
+@export var secondary: Color
+@export var tertiary:  Color
+@export var highlight: Color
+
+func _init() -> void:
+    primary   = color1
+    secondary = color2
+    tertiary  = color3
+    highlight = color4
+
+theme_name: "Tri-Stars Zaku II"
+color1: Color(0.522, 0.137, 0.816, 0.8)
+color2: Color(0.063, 0.059, 0.063, 0.71)
+color3: Color(1.0, 1.0, 1.0, 1.0)
+color4: Color(0.522, 0.137, 0.816, 0.3)
+primary:   Color(0.522, 0.137, 0.816, 0.8)
+secondary: Color(0.063, 0.059, 0.063, 0.71)
+tertiary:  Color(1.0, 1.0, 1.0, 1.0)
+highlight: Color(0.522, 0.137, 0.816, 0.3)
+
+lines are wierd when you think of them in terms of circles.
+lines become directions (coordinates,position, longitude, latitude, altitude) which really turns a circle into a square
+but lines in circles become frequencies? I think it's because lines aren't lines in circles their actual patterns. in circles were making lines where there are none and in squares we're ignoring ones that exists.
+
+I guess the inverse of altitude is pressure?
+
+Big Bird
+rgbagodot 1.0,.784,.118, 1.0
+rgb 255,200,30
+Sega Helix is a physical-media-first console that revives Sega’s arcade-console DNA without trying to compete as another generic modern box. It plays original Saturn discs, supports new physical releases, and gives developers two clear SDK profiles: Saturn Profile for 2D games and Dreamcast Profile for 3D games.
+
+The system uses modern hardware underneath, but games run inside defined Sega profiles so they keep that classic discipline. The Saturn Profile is 2D-focused with a controlled 16MB memory target, while the Dreamcast Profile handles 3D, online, and NAOMI-style arcade experiences. The rest of the system — HDMI, Ethernet, optional USB Wi-Fi, saves, media playback, caching, and cloud features — is handled by the modern OS layer.
+
+The business model is not just hardware. Sega becomes the certification and manufacturing backbone for a new physical-game ecosystem. Developers can use an open modern SDK, print as few as 10 official copies, scale through volume pricing, and sell directly to fans. Sega certifies releases with a Sega Helix Certified seal, like a modern quality mark: the game boots, saves safely, works offline, supports the correct profile, and is complete on disc.
+
+Launch it with 3–5 exclusives and the message is simple:
+
+Old discs. New games. Complete on disc.
+Backward-compatible, but not backward-looking.
+Two legacies. One platform.
+
+Sega Helix is a modern Sega console built around physical games again. It has two development profiles: Saturn for 2D, Dreamcast for 3D. It plays original Saturn discs, supports new certified physical releases, and gives indie developers an open SDK plus small-batch Sega manufacturing — even 10-copy runs. Sega makes money from hardware, certification, manufacturing, accessories, first-party games, and collector releases, while players get something modern consoles forgot: put in the disc and play.
+
+Certification model
+Community Print
+Sega Certified Release
+Sega Select
+
+certification exams
+school curriculum licenses
+teacher certification
+student exam vouchers
+official textbooks/workbooks
+online training platform
+classroom bundles
+annual school support plans
+developer conference events
+physical publishing certification
+QA certification
+instructor certification
+studio hiring partnerships
+
+Sega Helix Console = hardware lab
+Helix Studio = learning environment
+Sega Curriculum = classroom path
+Sega Certifications = credentials
+Sega Certified Releases = proof of skill
+Sega Physical Publishing = commercial outcome
+
+Build the game.
+Pass the lab.
+Order 10 copies.
+Open the case.
+See your name on the spine.
+
+Node2D (HexBoard)
+├── CanvasLayer
+│   ├── DebugHUD (VBoxContainer)
+│   │   └── Toggle_IO (Button)
+│   └── SettingsPanel (Panel)
+│       └── VBoxContainer
+│           ├── Label ("Settings")
+│           ├── HBoxContainer
+│           │   ├── Label ("Theme")
+│           │   └── OptionButton
+│           └── Button ("Close")
+

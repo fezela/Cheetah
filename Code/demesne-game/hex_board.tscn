@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://dqwnsnsyhribu"]
+
+[ext_resource type="Script" uid="uid://qefkgtdkca8b" path="res://hex_board.gd" id="1_i6h31"]
+[ext_resource type="Script" uid="uid://dgg2aojl64sja" path="res://debug_hud.gd" id="2_4fwt3"]
+[ext_resource type="Script" uid="uid://c7dr6euyysjlo" path="res://settings_panel.gd" id="3_qvd56"]
+
+[node name="HexBoard" type="Node2D" unique_id=1399511915]
+script = ExtResource("1_i6h31")
+
+[node name="DebugHUD" type="CanvasLayer" parent="." unique_id=397245177]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="DebugHUD" unique_id=53415121]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("2_4fwt3")
+
+[node name="Toggle_IO" type="Button" parent="DebugHUD/VBoxContainer" unique_id=894756410]
+layout_mode = 2
+
+[node name="Settings_IO" type="Button" parent="DebugHUD/VBoxContainer" unique_id=1709465521]
+layout_mode = 2
+
+[node name="SettingsPanel" type="Panel" parent="." unique_id=318048521]
+offset_left = 805.0
+offset_top = 36.0
+offset_right = 1058.0
+offset_bottom = 299.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("3_qvd56")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel" unique_id=458326270]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -92.5
+offset_top = -90.5
+offset_right = 101.5
+offset_bottom = 94.5
+
+[node name="SettingsLabel" type="Label" parent="SettingsPanel/VBoxContainer" unique_id=1474713593]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel/VBoxContainer" unique_id=1676789398]
+layout_mode = 2
+
+[node name="ThemeLabel" type="Label" parent="SettingsPanel/VBoxContainer/VBoxContainer" unique_id=412042629]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel/VBoxContainer/VBoxContainer" unique_id=283833518]
+layout_mode = 2
+size_flags_vertical = 3
